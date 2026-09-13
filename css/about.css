@@ -1,10 +1,16 @@
 /* meals  */
-.meals .content ul{
-    overflow: hidden;
-}
+
 .meals .content ul li{
+    border:1px solid #fff;
     background-image: radial-gradient(#2c5364, #203a43, #0f2027);
 }
+.meals .content ul li:first-child{
+    border-left: none;
+}
+.meals .content ul li:last-child{
+    border-right: none;
+}
+
 .meals .content ul li img{
     width: 30%;
 }
