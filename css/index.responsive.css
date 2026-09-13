@@ -34,7 +34,6 @@
     #AboutUs  .box .item.bg {
         height: 200px;
         margin:20px 0px;
-        /* width: 360px; */
     }
     #AboutUs .box .content h5 {
         font-size: 18px;
@@ -61,7 +60,7 @@
         flex-wrap: nowrap;
         justify-content: center;
         width: max-content;
-        margin:0px 0px 20px 0px;
+        margin:0px 0px 0px 0px;
     }
     #Menu .content  .nav.box .nav-link{
         padding: 20px 10px;
@@ -222,7 +221,7 @@
     }
     /* meals responsive section */
     .meals .content li {
-        width: 150px;
+        width: initial;
     }
     /*About responsive section */
     #AboutUs  .box .item.bg h3 {
@@ -253,7 +252,6 @@
     }
     #Menu .content  .nav.box .nav-link{
         width:initial;
-        /* padding: 15px 0px; */
     }
     #Menu .content  .box .nav-link::before{
         top: 50%;
@@ -267,7 +265,6 @@
     }
     #Menu .content .box .nav-link img{
         width: 40px;
-        /* padding: 0px 15px; */
     }
     /* order responsive section */
     #OrderNow .content .container .box form{

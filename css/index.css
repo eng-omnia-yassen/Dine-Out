@@ -38,6 +38,7 @@ nav .offcanvas{
 }
 nav .offcanvas .offcanvas-header i{
     transition-duration: 1s;
+    cursor: pointer;
 }
 
 nav .offcanvas .offcanvas-header i:hover{
@@ -116,12 +117,13 @@ nav .offcanvas .offcanvas-body .social ul li:nth-of-type(4) a{
     color:  #1da1f2;
 }
 
+nav .offcanvas .offcanvas-body .social ul li a{
+    transition-duration: .5s;
+}
 
 nav .offcanvas .offcanvas-body .social ul li:hover a{
     color: var(--bs-warning);
 }
-
-
 
 /* carousel */
 #Home  .carousel-inner{
@@ -158,6 +160,7 @@ nav .offcanvas .offcanvas-body .social ul li:hover a{
 #Home  .carousel-inner .carousel-item:nth-of-type(1){
     transform: scale(1);
     transition-duration: 1s;
+    z-index: initial;
 }
 #Home  .carousel-inner .carousel-item:nth-of-type(1).active{
     transform: scale(1.1);

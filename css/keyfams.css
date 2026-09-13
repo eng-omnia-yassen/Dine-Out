@@ -1,8 +1,8 @@
 @keyframes pizza{
-    from{
+    100%{
         transform:translate(0px,0px) rotate(0deg);
     }
-    to{
+    0%{
         transform:translate(0px,0px) rotate(360deg);
     }
 }
